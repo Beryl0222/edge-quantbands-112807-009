@@ -143,6 +143,10 @@
       0.75
     ]
   },
+  "drift_band": [
+    -1.8,
+    0.75
+  ],
   "tensors": [
     "block_l",
     "block_r",
