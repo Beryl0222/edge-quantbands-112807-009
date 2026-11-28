@@ -1,0 +1,121 @@
+{
+  "rows": [
+    [
+      "z1",
+      "left",
+      1,
+      1.25,
+      1.25,
+      3,
+      "block_l"
+    ],
+    [
+      "z2",
+      "left",
+      3,
+      1.1,
+      1.6,
+      2,
+      "block_l"
+    ],
+    [
+      "z3",
+      "left",
+      4,
+      2.4,
+      2.4,
+      1,
+      "block_l"
+    ],
+    [
+      "z4",
+      "right",
+      5,
+      4,
+      5,
+      3,
+      "block_r"
+    ],
+    [
+      "z5",
+      "right",
+      6,
+      6,
+      "inf",
+      2,
+      "block_r"
+    ],
+    [
+      "z6",
+      "right",
+      8,
+      4.6,
+      4.6,
+      1,
+      "block_r"
+    ]
+  ],
+  "refinements": {
+    "z2": 1.3,
+    "z4": 4.5
+  },
+  "requests": [
+    [
+      "*",
+      7,
+      6,
+      0.75
+    ],
+    [
+      "left",
+      7,
+      6,
+      0.5
+    ],
+    [
+      "*",
+      9,
+      5,
+      0.75
+    ]
+  ],
+  "probe": [
+    "work-13",
+    4.25,
+    4.6
+  ],
+  "timeline": [
+    [
+      "calibrate",
+      7
+    ],
+    [
+      "clip",
+      7
+    ],
+    [
+      "correct-weight",
+      "z5",
+      1
+    ],
+    [
+      "resolve",
+      "z4"
+    ],
+    [
+      "expire",
+      9
+    ],
+    [
+      "rejudge",
+      "work-13"
+    ]
+  ],
+  "block_read_limit": 1,
+  "active_cells": 64,
+  "tensors": [
+    "block_l",
+    "block_r",
+    "spare"
+  ]
+}
