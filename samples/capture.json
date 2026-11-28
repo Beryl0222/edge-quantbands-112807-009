@@ -113,6 +113,36 @@
   ],
   "block_read_limit": 1,
   "active_cells": 64,
+  "probe_batch": [
+    [
+      "work-13",
+      "right",
+      4.25,
+      4.6
+    ],
+    [
+      "work-21",
+      "left",
+      1.15,
+      1.31
+    ],
+    [
+      "work-22",
+      "right",
+      4.6,
+      4.6
+    ]
+  ],
+  "check_profiles": {
+    "left": [
+      0.6,
+      0.75
+    ],
+    "right": [
+      0.5,
+      0.75
+    ]
+  },
   "tensors": [
     "block_l",
     "block_r",
